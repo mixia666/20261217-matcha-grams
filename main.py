@@ -3,7 +3,8 @@
 Ratios: matcha:water 1:10 for a smooth, lump-free paste; milk about
 4.5x the matcha water so the green stays vivid over ice; sweetener
 at twice the matcha weight balances bitterness without masking it.
-408 characters, inside the 500-character gate.
+408 characters, inside the 500-character gate. The spoon layering
+keeps the first sip milky and the last one green.
 """
 
 import os
